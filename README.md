@@ -1,10 +1,10 @@
-# Docházka | Jeden systém pro plán směn i podklady pro mzdy
+![Docházka. Od směn k výkazům. Evidence času a export do Excelu.](portfolio-uvod.jpg)
 
-**Týmový kalendář jsem rozšířila o osobní evidenci času a výkazy, které několik měsíců sloužily jako podklady pro zpracování mezd.** Propojila jsem plán směn s osobním portálem zaměstnance a exportem do Excelu. Samotné mzdy se zpracovávaly mimo aplikaci.
+# Docházka od plánu směn po podklady pro mzdy
 
-Na začátku potřeboval tým vědět, kdo bude v práci. Pro mzdové podklady už bylo důležité, kolik hodin člověk odpracoval. Navrhla jsem pravidla pro překryvy záznamů, různé úvazky a přístup k opravám. Vývoj jsem vedla s pomocí AI v Macaly.
+Na začátku potřeboval tým vědět, kdo bude v práci. Pro mzdové podklady už bylo důležité, kolik hodin kdo skutečně odpracoval. Propojila jsem plán směn s osobním portálem zaměstnance a exportem do Excelu. **Výkazy několik měsíců sloužily při zpracování mezd.**
 
-**Hana Dočekalová · návrh procesu, funkční pravidla a vedení vývoje**
+Navrhla jsem pravidla pro překryvy záznamů, různé úvazky a přístup k opravám. Vývoj jsem vedla s pomocí AI v Macaly. Veřejná ukázka používá fiktivní data.
 
 [Případová studie v PDF](Dochazka_studie.pdf) · [HTML ke stažení](Dochazka.html) · [Ukázkový Excel](ukazky/Dochazka-A01.xlsx) · [Rozhodnutí a scénáře](Pripadova-studie.md)
 
